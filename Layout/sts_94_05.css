@@ -1,0 +1,90 @@
+body {
+  background-color: cornsilk;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 0 auto;
+  padding: 20px;
+  color: rgb(50, 51, 57);
+}
+
+header {
+  color: rgb(112, 110, 92);
+  background-color: rgb(255, 239, 177);
+  border-top: 5px solid rgba(255, 0, 0, 0.153);
+  border-bottom: 5px solid rgba(255, 0, 0, 0.153);
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+header h1{
+    font-size: 28px;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+
+}
+header h1:hover{
+    color: darksalmon;
+    font-size: 28px;
+    
+}
+
+header h2 {
+    font-size: 24px;
+    color: #da886f;
+    margin: 5px 0;
+}
+
+section.Gambar {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+section.Gambar a
+{
+    width: 31%;
+    display: block;
+}
+.efekgambar {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 3px solid #666;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.efekgambar:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+section.subjudul {
+    background-color: #e3e8de;
+    border-top: 2px solid #8c9780;
+    border-bottom: 2px solid #8c9780;
+    padding: 5px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+section.subjudul h3 {
+    margin: 0;
+    color: #5b3e2b;
+}
+
+section.content {
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+p {
+    text-indent: 50px;
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}

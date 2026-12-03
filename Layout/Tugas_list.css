@@ -1,0 +1,86 @@
+body{
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+  background-color: rgba(232, 187, 172, 0.575);
+}
+/*daftar buah*/ 
+.buah{
+  background-color: darksalmon;
+  padding: 7px 10px;
+}
+buah h3{
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+buah.ol{
+  background-color: rgb(203, 188, 216);
+  list-style-position: inside;
+  padding: 10px;
+  margin: 0;
+}
+.buah li{
+  background-color: rgb(177, 194, 159);
+  margin-bottom: 3px;
+  padding: 4px;
+}
+.buah .stroberi{
+  background-color: #e9d2a8;
+}
+/* Lorem Ipsum */
+
+.lorem {
+  background-color: rgb(212, 192, 185);
+  padding: 7px 10px;
+}
+
+.lorem h3 {
+  font-size: 12px;
+  margin: 5px 0 12px;
+}
+
+.lorem ul {
+  background-color: rgb(168, 194, 168);
+  list-style-type: square;
+  list-style-position: inside;
+  padding: 10px;
+  margin: 0;
+}
+
+.lorem li {
+  background-color: rgb(240, 203, 209);
+  margin-bottom: 4px;
+  padding: 4px;
+}
+
+/* Macam-Macam Icon */
+
+.icon {
+  background-color: rgb(220, 194, 185);
+  padding: 7px 10px;
+}
+
+.icon h3 {
+  font-size: 12px;
+  margin: 5px 0 12px;
+}
+
+.icon ul {
+  background-color: rgb(186, 213, 186);
+  list-style-type: square;
+  list-style-position: inside;
+  padding: 10px;
+  margin: 0;
+}
+
+.icon li {
+  background-color: rgb(231, 231, 173);
+  margin-bottom: 4px;
+  padding: 4px;
+}
+
+.icon i {
+  color: black;
+  font-size: 12px;
+  margin-right: 3px;
+}
